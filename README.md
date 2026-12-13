@@ -1,4 +1,4 @@
-﻿# WorkBoard â€“ Daily Work Log
+﻿# WorkBoard  Daily Work Log
 
 A web app for logging daily work. Each team member keeps their work log in **their own Excel workbook in their
 OneDrive**. Everything they add, edit or delete in the app is written straight back to that workbook. Teammates can
